@@ -83,3 +83,12 @@ Rest接口返回消息格式全部为json格式
 "hAddress": "我的地址",
 "birthday": 1556356696000
 }
+
+
+登录接口 POST /auth/login/
+参数：uid 用户id
+     password 密码
+     deviceId 设备Id
+返回值：token值
+
+注销接口 GET /auth/logout/{uid}
