@@ -42,6 +42,27 @@ Rest接口返回消息格式全部为json格式
 }
 }
 
+修改用户信息接口 POST /user/update
+上传参数：json格式
+{
+"uid": 44689882039189504,
+"account": "178323wefw",
+"phoneNum": "18910430596",
+"mail": "179979304@qq.com",
+"sex": 1,
+"headUrl": "/user/1234566.jpg",
+"passWord": "",
+"nickName": "rick",
+"signature": "在这里大家真诚交流",
+"qq": "179979304",
+"wechat": "luyufeng_24",
+"alipay": "",
+"ip": "",
+"registration": 1556356696000,
+"hAddress": "我的地址",
+"birthday": 1556356696000
+}
+
 注册用户接口 POST /user/resiger
 上传参数：json格式  
 {
@@ -62,4 +83,3 @@ Rest接口返回消息格式全部为json格式
 "hAddress": "我的地址",
 "birthday": 1556356696000
 }
-
