@@ -29,7 +29,6 @@ Rest接口返回消息格式全部为json格式
 "mail": "179979304@qq.com",
 "sex": 1,
 "headUrl": "/user/1234566.jpg",
-"passWord": "",
 "nickName": "rick",
 "signature": "在这里大家真诚交流",
 "qq": "179979304",
@@ -51,7 +50,6 @@ Rest接口返回消息格式全部为json格式
 "mail": "179979304@qq.com",
 "sex": 1,
 "headUrl": "/user/1234566.jpg",
-"passWord": "",
 "nickName": "rick",
 "signature": "在这里大家真诚交流",
 "qq": "179979304",
@@ -72,7 +70,6 @@ Rest接口返回消息格式全部为json格式
 "mail": "179979304@qq.com",
 "sex": 1,
 "headUrl": "/user/1234566.jpg",
-"passWord": "",
 "nickName": "rick",
 "signature": "在这里大家真诚交流",
 "qq": "179979304",
@@ -92,3 +89,5 @@ Rest接口返回消息格式全部为json格式
 返回值：token值  该token值放于所有接口的header中
 
 注销接口 GET /auth/logout/{uid}
+
+
